@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lewa Skincare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Lewa Skincare</h1>
+        <p>Your Path to Beauty and Confidence</p>
+    </header>
+
+    <nav>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#order">Order</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="images/lewa1.jpeg" alt="Skincare Banner">
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <h2>Our Products</h2>
+
+        <div class="product">
+            <img src="images/intense.jpeg" alt="Face Cream">
+            <h3>Intense Lightening</h3>
+            <p>₦35,000</p>
+            <button onclick="addToCart('Intense Lightening Mini kit', 35000)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/luxe.jpeg" alt="Face Wash">
+            <h3>Luxe Radiant</h3>
+            <p>₦70,000</p>
+            <button onclick="addToCart('Luxe Radiant Full kit', 70000)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="images/vita.jpeg" alt="Body Lotion">
+            <h3>Vitamin.c Brightening</h3>
+            <p>₦55,000</p>
+            <button onclick="addToCart('Vitamin-.c Brightening Full kit', 55000)">Add to Cart</button>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>
+            We provide quality skincare products made specially for Nigerian skin types.
+            Our products are safe, affordable and dermatologist tested.
+        </p>
+    </section>
+
+    <!-- Cart Section -->
+    <section id="order" class="cart">
+        <h2>Your Cart</h2>
+        <ul id="cartItems"></ul>
+        <p><strong>Total: ₦<span id="total">0</span></strong></p>
+
+        <h3>Checkout</h3>
+        <form id="checkoutForm">
+            <input type="text" placeholder="Full Name" required>
+            <input type="text" placeholder="Phone Number" required>
+            <input type="text" placeholder="Delivery Address" required>
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Lewa Skincare | Nigeria</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
